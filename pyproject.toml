@@ -1,0 +1,21 @@
+[project]
+name = "ctf-writeups"
+version = "0.1.0"
+description = "CTF and crypto challenge writeups"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "crypto-from-scratch",
+    "pwntools",
+    "pycryptodome>=3.23.0",
+    "pyjwt>=2.14.0",
+    "requests",
+]
+
+[tool.uv]
+package = false
+
+# Local development. Before making this repo public, replace with:
+# crypto-from-scratch = { git = "https://github.com/fluoxetines73/crypto-from-scratch", tag = "v0.1.0" }
+[tool.uv.sources]
+crypto-from-scratch = { path = "../crypto-from-scratch", editable = true }

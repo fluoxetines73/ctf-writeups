@@ -1,6 +1,6 @@
 import hashlib
 
-from atomic.ECC.ecc import ECCurve, Point
+from cryptolib.ecc.curve import ECCurve, Point
 
 # The Elliptic Curve Diffie-Hellman Key Exchange goes as follows:
 curve = ECCurve(497, 1768, 9739)

@@ -1,4 +1,4 @@
-from atomic.ECC.ecc import ECCurve, Point
+from cryptolib.ecc.curve import ECCurve, Point
 
 curve = ECCurve(497, 1768, 9739)
 x = 4726

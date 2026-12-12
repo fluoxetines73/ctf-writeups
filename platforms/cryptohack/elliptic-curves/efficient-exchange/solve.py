@@ -3,7 +3,7 @@ import hashlib
 from Crypto.Cipher import AES
 from Crypto.Util.Padding import pad, unpad
 
-from atomic.ECC.ecc import ECCurve, Point
+from cryptolib.ecc.curve import ECCurve, Point
 
 
 def is_pkcs7_padded(message):
